@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Forms</title>
+</head>
+<meta charset="UTF-8">
+<title>Forms 101</title>
+<body>
+    <section id="simple-form">
+<h2>Simple Form</h2>
+<form method="post"
+action ="process.php"
+enctype="multipart/form-data"
+id="simple-form"
+name="simple-form"
+class="forms">  
+
+<div class="form-group">
+
+<label for="username">username:</label>
+<input type="text" name="username" id="username">
+</div>
+<div class="form-group">
+
+<label for="password">password:</label>
+<input type="password" name="password" id="password">
+</div>
+<div class="form-group">  
+    <input type="submit" name="login" value="Login">
+    <input type="reset" name="reset" value="Clear">
+
+
+</div>
+</form>
+    </section>
+    <section id="chicken-recepe-form">   
+        <h2>Chicken Recepe </h2>
+  <form method="post" action="process2.php"> 
+    <div>
+    <label for="Dry ingredients">
+        Dry ingredients:
+    </label>
+     <input id="dry-ingredients" type="text" name="chicken_recepe" value="">
+    <input id="dry-ingredients" type="checkbox" value="salt" required>salt
+    <input id="dry-ingredients" type="checkbox" value="pepper" required>pepper
+    <input id="dry-ingredients" type="checkbox"value="thyme" required>thyme
+
+   
+    </div>
+    <div class="form-group">
+    <label for="grilled">grilled:</label>
+    <input name="grilled" type="radio" id="grilled-yes" value="1">Yes
+    <input name="grilled" type="radio" id="grilled-no" value="0">No
+    </div>   
+<div class="form-group">
+    <label for="steps">steps:</label>
+    <textarea id="steps" name="steps"></textarea>
+    </div>
+    <div class="form-group">  
+    <input type="submit" name="login" value="submitt">
+    <input type="reset" name="reset" value="reset">
+
+
+</div>
+</form>
+
+
+    </section>
+</body>
+</html>
