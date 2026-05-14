@@ -1,24 +1,58 @@
-#features{
-    background-color: beige;
 
-}
-
-body,header ,h1,section{
-    border-style: dotted;
-    border-color: turquoise;
-    border-width: 2px;
-
-}
 h1{
-    padding-top: 10px;
-    padding-bottom: 10px;
-     padding-left:10px ;
-  padding-right: 10px;
+    color:#ffffff;
+    background-color: rgb(255,0,0);
+    border-color: rgba(255,0,0,0.1);
+}
 
-   padding:10px;
-   /*TRouBLe  */
-   padding:5px 10px 13px 50px;
-   /* this applies to all the four margins */
-   margin: 5px;
+:root {
    
+
+    /* ===============================
+       BACKGROUND COLORS
+       =============================== */
+
+    /* Deep night blue */
+    --col-bg-deep: #08131f;
+
+    /* Main dark surface */
+    --col-bg-mid: #102030;
+
+    /* Transparent glass effect */
+    --col-bg-light: rgba(16, 32, 48, 0.82);
+
+    /* ===============================
+       PRIMARY ACCENT COLORS
+       =============================== */
+
+    /* Neon cyan */
+    --col-cyan: #00d5d8;
+
+    /* Bright electric cyan */
+    --col-cyan-light: #4ff6ea;
+
+    /* GTA VI pink/coral */
+    --col-coral: #ff4f87;
+
+    /* Soft neon pink */
+    --col-pink-soft: #ff9bb3;
+
+    /* Sunset orange */
+    --col-sunset: #ff9f43;
+
+    /* Warm amber */
+    --col-amber: #ffc46b;
+
+    /* ===============================
+       TEXT COLORS
+       =============================== */
+
+    /* Main light text */
+    --col-cream: #fff8f2;
+
+    /* Secondary muted text */
+    --col-muted: #7ea0b3;
+}
+body{
+    color:var(--col-coral);
 }
