@@ -1,9 +1,5 @@
 
-h1{
-    color:#ffffff;
-    background-color: rgb(255,0,0);
-    border-color: rgba(255,0,0,0.1);
-}
+
 
 :root {
    
@@ -54,5 +50,11 @@ h1{
     --col-muted: #7ea0b3;
 }
 body{
-    color:var(--col-coral);
+font-family: 'Instrument Sans', sans-serif;
+font-size: 12px;
+font-weight: normal;
+font-style: normal;
+}
+h1, h2 {
+font-family: 'Bree Serif', 'Grand Hotel', serif;
 }
