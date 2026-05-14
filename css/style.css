@@ -50,11 +50,7 @@
     --col-muted: #7ea0b3;
 }
 body{
-font-family: 'Instrument Sans', sans-serif;
-font-size: 12px;
-font-weight: normal;
-font-style: normal;
-}
-h1, h2 {
-font-family: 'Bree Serif', 'Grand Hotel', serif;
+      
+      color: var(--col-coral);
+      
 }
