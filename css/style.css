@@ -155,8 +155,8 @@ section{
 section:hover{
   border-left-color: var(--col-cyan);
 }
-p{
-
+p , h4{
+   
    color:var(--col-cream);
 
 }
@@ -172,4 +172,26 @@ main i{
 h2{
    color:var(--col-sunset);
    border-bottom: 2px solid var(--col-amber) ;
+}
+ main ul ,main ol{
+   padding-left: 24px;
+   color: var(--col-cream);
+}
+main li{
+   margin-left: 4px;
+
+}
+
+li:first-child{
+    color: var(--col-pink-soft);
+    font-weight: bold;
+}
+
+main ul li::marker{
+
+   color: var(--col-cyan);
+  
+}
+main ol li::marker{
+   color: var(--col-coral);
 }
