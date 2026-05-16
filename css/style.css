@@ -195,3 +195,18 @@ main ul li::marker{
 main ol li::marker{
    color: var(--col-coral);
 }
+#logo img{
+   max-width: 100%;
+   border-radius: 10px;
+
+}
+
+footer p{
+   
+   color: var(--col-muted);
+  
+}
+hr{
+
+   border: 1px solid var(--col-cyan );
+}
