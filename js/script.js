@@ -53,5 +53,5 @@ const add =function add(number_1, number_2){
 }
 console.log(add(4,2));
 
-const multiply = (x,y) => x*y;
+const multiply = (x,y) => x*y
 console.log(multiply(2,5));
