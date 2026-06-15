@@ -149,8 +149,8 @@ bbit_2b_student.forEach(function(student){
   console.log( student.name);
 });
 
-console.log(bbit_2b_student.keys().toArray);
+console.log(Object.keys(student));
 
-console.log(bbit_2b_student.values().toArray);
+console.log(Object.values(student));
 
-console.log(bbit_2b_student.entries().toArray);
+console.log(Object.entries(student));
