@@ -154,3 +154,29 @@ console.log(Object.keys(student));
 console.log(Object.values(student));
 
 console.log(Object.entries(student));
+
+//DOM
+console.log(document);
+console.log(document );
+
+//Elements on our page
+const heading = document.querySelector("#mainHeading");
+console.log(heading);
+const previewImage = document.querySelector("img");
+console.log(previewImage);
+const aboutSection= document.getElementById('about');
+console.log(aboutSection);
+
+const allSections = document.querySelectorAll('section');
+console.log(allSections);
+
+const allNavLinks = document.querySelectorAll("nav a");
+console.log(allNavLinks); 
+//get an element
+let aboutParagraph = document.querySelector("#about p");
+
+//Cghange its text
+
+aboutParagraph.textContent = "This text was changed!";
+aboutParagraph.style.color = "red";
+
