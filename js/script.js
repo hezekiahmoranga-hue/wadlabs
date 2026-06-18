@@ -162,8 +162,7 @@ console.log(document );
 //Elements on our page
 const heading = document.querySelector("#mainHeading");
 console.log(heading);
-const previewImage = document.querySelector("img");
-console.log(previewImage);
+
 const aboutSection= document.getElementById('about');
 console.log(aboutSection);
 
@@ -180,3 +179,47 @@ let aboutParagraph = document.querySelector("#about p");
 aboutParagraph.textContent = "This text was changed!";
 aboutParagraph.style.color = "red";
 
+//setting/setter - update
+const previewImage = document.querySelector("img");
+console.log(previewImage);
+
+//via the DOM
+previewImage.setAttribute("title","New Title of Image");
+previewImage.setAttribute("alt","New alternate text for the image");
+console.log(previewImage.alt);
+console.log(previewImage.title);
+
+//Event Handling - Events (user events - click, key events , scroll)
+
+//get the element of interest - button with an id of changeTextBtn
+let changeTextBtn = document.querySelector("#changeTextBtn");
+let demoText =  document.querySelector("#demoText");
+
+
+changeTextBtn.addEventListener("click",function(event){
+console.log("Someone clicked me!");
+demoText.textContent = "I have been changed when you clicked";
+demoText.style.color = "orange";
+demoText.style.fontSize = "16px";
+});
+
+// use case 2
+let highlightSectionsBtn = document.querySelector("#highlightSectionsBtn");
+
+highlightSectionsBtn.addEventListener("click", function(event){
+  document.querySelector("#about").classList.toggle("section-highlight");
+    // REMOVED the single #about toggle line to prevent double-toggling
+    
+    // Highlight all the sections cleanly
+    document.querySelectorAll("section").forEach(function(section){
+        section.classList.toggle("section-highlight");
+    });
+});
+
+document.querySelector("#nameInput").addEventListener("input",function(event){
+  
+  document.querySelector("#nameOutput").textContent = 
+  "Hello " + document.querySelector("#nameInput").value + "!";
+
+
+});
