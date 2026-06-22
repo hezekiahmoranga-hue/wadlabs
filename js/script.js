@@ -223,3 +223,69 @@ document.querySelector("#nameInput").addEventListener("input",function(event){
 
 
 });
+
+let gtaCommentTextArea = document.querySelector("#commentInput");
+let charCountParagraph = document.querySelector("#charCount");
+
+gtaCommentTextArea.addEventListener("input", function(e){
+
+  //code goes here a.k.a what will be executed when the event happends
+
+  //console.log("typing...");
+
+  let numberOfChars = gtaCommentTextArea.value.length;
+ // console.log("Number of characters :", numberOfChars);
+  //charCountParagraph.textContent = "Characters: " + numberOfChars;
+//prevent the user from typing after 60 characters
+if(numberOfChars > 60){
+  
+  e.preventDefault();
+  gtaCommentTextArea.readOnly = true;
+}else{
+  //update the paragraph
+charCountParagraph.textContent = "Characters: " + numberOfChars;
+
+}
+
+});
+
+
+let keyOutput = document.querySelector("#keyOutput");
+
+document.addEventListener("keydown", function(event){
+
+  keyOutput.textContent = "You pressed : " + event.key ;
+});
+
+//case 6 - to - do list
+let wishListInput = document.querySelector("#wishlistInput");
+let wishListButton = document.querySelector("#wishlistForm button");
+//<ul> </ul>
+let wishListItems= document.querySelector("#wishlistItems");
+
+wishListButton.addEventListener("click", function(event){
+
+  event.preventDefault();
+
+  let wishListInputValue = wishListInput.value;
+  console.log(wishListInputValue);
+
+  if(wishListInputValue != ""){
+ //console.log(wishListInputValue);
+  let li = document.createElement("li");
+  //li.textContent = wishListInputValue;
+
+  let button = document.createElement("button");
+  button.textContent = "Delete";
+  li.textContent = wishListInputValue ;
+  li.appendChild(button);
+
+
+
+  wishListItems.appendChild(li);
+
+  wishListInput.value = "";
+  } 
+
+});
+
